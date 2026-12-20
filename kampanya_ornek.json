@@ -1,8 +1,15 @@
 {
-  "id": "2026-w51",
-  "title": " ",  //Haftanın Koli Fırsatı
-  "badge": " ",  //BU HAFTA
-  "price": " ",  //Toptan Fiyat için Yazın
-  "description": " ",  //Bu hafta seçili koli ürünlerde özel kampanya fiyatı. Stoklarla sınırlıdır.
-  "whatsapp_text": " ",  //Merhaba, Haftanın Koli Fırsatı hakkında bilgi ve sipariş vermek istiyorum.
+  "_not_id": "Ekranda görünmez. Her yeni kampanyada değiştirin (örn. 2026-w51 → 2026-w52). Telefonlar bildirimi bu değişince gönderir.",
+  "_not_badge": "Üstteki küçük sarı etiket. Kısa etiket (örn. BU HAFTA, AYLIK FIRSAT, SÜRPRİZ).",
+  "_not_title": "Büyük kalın başlık (örn. Çaykur Çay Koli Fırsatı). Boş kalırsa kampanya yayınlanmaz ve bildirim gitmez.",
+  "_not_price": "Yeşil fiyat yazısı (örn. Koli 1.150 TL). Boş bırakırsanız fiyat satırı gizlenir.",
+  "_not_description": "Açıklama metni (istediğiniz kadar satır). Alt satıra geçmek için \\n, boş satır için \\n\\n yazın.",
+  "_not_whatsapp_text": "WhatsApp'a gidince hazır yazılan mesaj (örn. Merhaba, ... sipariş vermek istiyorum.)",
+
+  "id": "",
+  "badge": "",
+  "title": "",
+  "price": "",
+  "description": "",
+  "whatsapp_text": ""
 }
